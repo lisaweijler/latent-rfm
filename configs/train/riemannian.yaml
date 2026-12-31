@@ -1,0 +1,50 @@
+# Training config of the released model (see checkpoints/MANIFEST.md).
+# Set the dataset paths (train.data_dpath / scannetpp_data_dpath / re10k_data_dpath) before training.
+# train.rgb_head_checkpoint_path is only used for the RGB visualisations logged during training.
+model:
+  input_dim: 8192
+  num_patches: 777
+  model_dim: 768
+  num_heads: 12
+  num_layers: 8
+  num_manifolds: 4
+  latent_backbone: vggt
+train:
+  data_dpath: /path/to/scannetpp_subsampled
+  scannetpp_data_dpath: /path/to/scannetpp_subsampled
+  re10k_data_dpath: /path/to/re10k_chunks
+  init_lr: 0.0005
+  warmup_steps: 10000
+  weight_decay: 0.0
+  max_grad_norm: 1.0
+  batch_size: 16
+  num_workers: 12
+  epochs: 12
+  val_interval_steps: 3000
+  log_vis_eval_step_freq: 6000
+  log_vis_freq_step: 3000
+  save_interval_steps: 1000
+  use_wandb: true
+  time_shift: 6.0
+  vis_batch_seed: 1234
+  token_precision_mode: auto
+  use_ema: true
+  ema_decay: 0.9999
+  rgb_head_checkpoint_path: checkpoints/rgb_head_vitb.pt
+  token_stats_path: null
+  vis_generation_steps: 10
+  log_interval_steps: 50
+dataset:
+  seq_lens:
+  - 5
+  - 4
+  - 3
+  - 2
+  re10k_sampling_prob: 0.5
+  canonical_img_h: 294
+  canonical_img_w: 518
+experiment_name: riemannian
+wandb:
+  project: latent-rfm
+  mode: offline
+mae_rgb: null

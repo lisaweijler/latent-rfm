@@ -1,0 +1,6819 @@
+{
+    "7b6477cb95": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    29,
+                    30,
+                    33,
+                    34
+                ],
+                "targets": [
+                    31,
+                    32
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    9,
+                    12,
+                    138,
+                    140
+                ],
+                "targets": [
+                    13,
+                    14
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    53,
+                    54,
+                    57,
+                    58
+                ],
+                "targets": [
+                    55,
+                    56
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    49,
+                    52,
+                    129,
+                    131
+                ],
+                "targets": [
+                    54,
+                    55
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    70,
+                    71,
+                    74,
+                    75
+                ],
+                "targets": [
+                    72,
+                    73
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    61,
+                    63,
+                    73,
+                    77
+                ],
+                "targets": [
+                    65,
+                    69
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    94,
+                    95,
+                    98,
+                    99
+                ],
+                "targets": [
+                    96,
+                    97
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    98,
+                    138,
+                    143,
+                    148
+                ],
+                "targets": [
+                    140,
+                    141
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    134,
+                    135,
+                    138,
+                    139
+                ],
+                "targets": [
+                    136,
+                    137
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    123,
+                    126,
+                    131,
+                    134
+                ],
+                "targets": [
+                    128,
+                    129
+                ]
+            }
+        }
+    ],
+    "c50d2d1d42": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    26,
+                    27,
+                    30,
+                    31
+                ],
+                "targets": [
+                    28,
+                    29
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    23,
+                    25,
+                    33,
+                    35
+                ],
+                "targets": [
+                    26,
+                    27
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    45,
+                    46,
+                    49,
+                    50
+                ],
+                "targets": [
+                    47,
+                    48
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    55,
+                    56,
+                    66,
+                    67
+                ],
+                "targets": [
+                    57,
+                    58
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    67,
+                    68,
+                    71,
+                    72
+                ],
+                "targets": [
+                    69,
+                    70
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    88,
+                    90,
+                    96,
+                    97
+                ],
+                "targets": [
+                    91,
+                    92
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    115,
+                    116,
+                    119,
+                    120
+                ],
+                "targets": [
+                    117,
+                    118
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    91,
+                    95,
+                    128,
+                    130
+                ],
+                "targets": [
+                    96,
+                    97
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    137,
+                    138,
+                    141,
+                    142
+                ],
+                "targets": [
+                    139,
+                    140
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    120,
+                    122,
+                    145,
+                    149
+                ],
+                "targets": [
+                    124,
+                    127
+                ]
+            }
+        }
+    ],
+    "cc5237fd77": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    17,
+                    18,
+                    21,
+                    22
+                ],
+                "targets": [
+                    19,
+                    20
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    4,
+                    9,
+                    140,
+                    142
+                ],
+                "targets": [
+                    12,
+                    13
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    37,
+                    38,
+                    41,
+                    42
+                ],
+                "targets": [
+                    39,
+                    40
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    59,
+                    62,
+                    77,
+                    80
+                ],
+                "targets": [
+                    65,
+                    66
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    80,
+                    81,
+                    84,
+                    85
+                ],
+                "targets": [
+                    82,
+                    83
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    87,
+                    90,
+                    128,
+                    135
+                ],
+                "targets": [
+                    93,
+                    94
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    99,
+                    100,
+                    103,
+                    104
+                ],
+                "targets": [
+                    101,
+                    102
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    92,
+                    95,
+                    101,
+                    104
+                ],
+                "targets": [
+                    98,
+                    99
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    135,
+                    136,
+                    139,
+                    140
+                ],
+                "targets": [
+                    137,
+                    138
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    136,
+                    139,
+                    145,
+                    149
+                ],
+                "targets": [
+                    141,
+                    142
+                ]
+            }
+        }
+    ],
+    "acd95847c5": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    22,
+                    23,
+                    26,
+                    27
+                ],
+                "targets": [
+                    24,
+                    25
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    10,
+                    13,
+                    32,
+                    37
+                ],
+                "targets": [
+                    15,
+                    16
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    49,
+                    50,
+                    53,
+                    54
+                ],
+                "targets": [
+                    51,
+                    52
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    45,
+                    49,
+                    68,
+                    72
+                ],
+                "targets": [
+                    52,
+                    53
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    65,
+                    66,
+                    69,
+                    70
+                ],
+                "targets": [
+                    67,
+                    68
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    77,
+                    80,
+                    86,
+                    89
+                ],
+                "targets": [
+                    82,
+                    84
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    113,
+                    114,
+                    117,
+                    118
+                ],
+                "targets": [
+                    115,
+                    116
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    98,
+                    101,
+                    130,
+                    137
+                ],
+                "targets": [
+                    107,
+                    108
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    136,
+                    137,
+                    140,
+                    141
+                ],
+                "targets": [
+                    138,
+                    139
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    120,
+                    122,
+                    134,
+                    137
+                ],
+                "targets": [
+                    127,
+                    129
+                ]
+            }
+        }
+    ],
+    "fb5a96b1a2": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    20,
+                    21,
+                    24,
+                    25
+                ],
+                "targets": [
+                    22,
+                    23
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    29,
+                    33,
+                    68,
+                    69
+                ],
+                "targets": [
+                    35,
+                    36
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    51,
+                    52,
+                    55,
+                    56
+                ],
+                "targets": [
+                    53,
+                    54
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    44,
+                    46,
+                    64,
+                    72
+                ],
+                "targets": [
+                    52,
+                    53
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    85,
+                    86,
+                    89,
+                    90
+                ],
+                "targets": [
+                    87,
+                    88
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    73,
+                    75,
+                    134,
+                    137
+                ],
+                "targets": [
+                    77,
+                    79
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    97,
+                    98,
+                    101,
+                    102
+                ],
+                "targets": [
+                    99,
+                    100
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    91,
+                    92,
+                    100,
+                    102
+                ],
+                "targets": [
+                    95,
+                    96
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    130,
+                    131,
+                    134,
+                    135
+                ],
+                "targets": [
+                    132,
+                    133
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    133,
+                    139,
+                    146,
+                    149
+                ],
+                "targets": [
+                    140,
+                    143
+                ]
+            }
+        }
+    ],
+    "a24f64f7fb": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    10,
+                    11,
+                    14,
+                    15
+                ],
+                "targets": [
+                    12,
+                    13
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    9,
+                    14,
+                    31,
+                    37
+                ],
+                "targets": [
+                    25,
+                    26
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    40,
+                    41,
+                    44,
+                    45
+                ],
+                "targets": [
+                    42,
+                    43
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    30,
+                    36,
+                    136,
+                    140
+                ],
+                "targets": [
+                    43,
+                    44
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    72,
+                    73,
+                    76,
+                    77
+                ],
+                "targets": [
+                    74,
+                    75
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    60,
+                    64,
+                    128,
+                    132
+                ],
+                "targets": [
+                    70,
+                    71
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    106,
+                    107,
+                    110,
+                    111
+                ],
+                "targets": [
+                    108,
+                    109
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    117,
+                    120,
+                    129,
+                    133
+                ],
+                "targets": [
+                    125,
+                    126
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    135,
+                    136,
+                    139,
+                    140
+                ],
+                "targets": [
+                    137,
+                    138
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    125,
+                    129,
+                    138,
+                    147
+                ],
+                "targets": [
+                    133,
+                    134
+                ]
+            }
+        }
+    ],
+    "1ada7a0617": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    19,
+                    20,
+                    23,
+                    24
+                ],
+                "targets": [
+                    21,
+                    22
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    21,
+                    22,
+                    128,
+                    143
+                ],
+                "targets": [
+                    23,
+                    69
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    37,
+                    38,
+                    41,
+                    42
+                ],
+                "targets": [
+                    39,
+                    40
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    31,
+                    32,
+                    69,
+                    70
+                ],
+                "targets": [
+                    34,
+                    36
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    87,
+                    88,
+                    91,
+                    92
+                ],
+                "targets": [
+                    89,
+                    90
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    78,
+                    79,
+                    101,
+                    103
+                ],
+                "targets": [
+                    81,
+                    82
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    103,
+                    104,
+                    107,
+                    108
+                ],
+                "targets": [
+                    105,
+                    106
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    105,
+                    121,
+                    128,
+                    143
+                ],
+                "targets": [
+                    126,
+                    127
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    131,
+                    132,
+                    135,
+                    136
+                ],
+                "targets": [
+                    133,
+                    134
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    136,
+                    137,
+                    142,
+                    149
+                ],
+                "targets": [
+                    138,
+                    140
+                ]
+            }
+        }
+    ],
+    "5eb31827b7": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    15,
+                    16,
+                    19,
+                    20
+                ],
+                "targets": [
+                    17,
+                    18
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    25,
+                    29,
+                    136,
+                    137
+                ],
+                "targets": [
+                    35,
+                    53
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    30,
+                    31,
+                    34,
+                    35
+                ],
+                "targets": [
+                    32,
+                    33
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    37,
+                    42,
+                    136,
+                    137
+                ],
+                "targets": [
+                    52,
+                    53
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    75,
+                    76,
+                    79,
+                    80
+                ],
+                "targets": [
+                    77,
+                    78
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    63,
+                    73,
+                    138,
+                    139
+                ],
+                "targets": [
+                    76,
+                    77
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    97,
+                    98,
+                    101,
+                    102
+                ],
+                "targets": [
+                    99,
+                    100
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    114,
+                    117,
+                    128,
+                    140
+                ],
+                "targets": [
+                    123,
+                    124
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    140,
+                    141,
+                    144,
+                    145
+                ],
+                "targets": [
+                    142,
+                    143
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    125,
+                    126,
+                    140,
+                    141
+                ],
+                "targets": [
+                    128,
+                    129
+                ]
+            }
+        }
+    ],
+    "3e8bba0176": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    10,
+                    11,
+                    14,
+                    15
+                ],
+                "targets": [
+                    12,
+                    13
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    16,
+                    17,
+                    128,
+                    130
+                ],
+                "targets": [
+                    19,
+                    20
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    43,
+                    44,
+                    47,
+                    48
+                ],
+                "targets": [
+                    45,
+                    46
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    37,
+                    40,
+                    44,
+                    49
+                ],
+                "targets": [
+                    42,
+                    43
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    86,
+                    87,
+                    90,
+                    91
+                ],
+                "targets": [
+                    88,
+                    89
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    64,
+                    66,
+                    144,
+                    148
+                ],
+                "targets": [
+                    71,
+                    72
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    114,
+                    115,
+                    118,
+                    119
+                ],
+                "targets": [
+                    116,
+                    117
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    90,
+                    93,
+                    144,
+                    148
+                ],
+                "targets": [
+                    94,
+                    95
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    136,
+                    137,
+                    140,
+                    141
+                ],
+                "targets": [
+                    138,
+                    139
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    125,
+                    129,
+                    144,
+                    148
+                ],
+                "targets": [
+                    130,
+                    136
+                ]
+            }
+        }
+    ],
+    "3f15a9266d": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    13,
+                    14,
+                    17,
+                    18
+                ],
+                "targets": [
+                    15,
+                    16
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    14,
+                    22,
+                    128,
+                    132
+                ],
+                "targets": [
+                    33,
+                    34
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    37,
+                    38,
+                    41,
+                    42
+                ],
+                "targets": [
+                    39,
+                    40
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    58,
+                    65,
+                    98,
+                    104
+                ],
+                "targets": [
+                    73,
+                    74
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    81,
+                    82,
+                    85,
+                    86
+                ],
+                "targets": [
+                    83,
+                    84
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    69,
+                    76,
+                    100,
+                    108
+                ],
+                "targets": [
+                    91,
+                    92
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    90,
+                    91,
+                    94,
+                    95
+                ],
+                "targets": [
+                    92,
+                    93
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    111,
+                    119,
+                    129,
+                    133
+                ],
+                "targets": [
+                    122,
+                    123
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    142,
+                    143,
+                    146,
+                    147
+                ],
+                "targets": [
+                    144,
+                    145
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    127,
+                    131,
+                    142,
+                    145
+                ],
+                "targets": [
+                    138,
+                    139
+                ]
+            }
+        }
+    ],
+    "21d970d8de": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    25,
+                    26,
+                    29,
+                    30
+                ],
+                "targets": [
+                    27,
+                    28
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    4,
+                    7,
+                    128,
+                    131
+                ],
+                "targets": [
+                    75,
+                    77
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    44,
+                    45,
+                    48,
+                    49
+                ],
+                "targets": [
+                    46,
+                    47
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    35,
+                    37,
+                    41,
+                    42
+                ],
+                "targets": [
+                    38,
+                    39
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    62,
+                    63,
+                    66,
+                    67
+                ],
+                "targets": [
+                    64,
+                    65
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    79,
+                    80,
+                    128,
+                    131
+                ],
+                "targets": [
+                    81,
+                    125
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    110,
+                    111,
+                    114,
+                    115
+                ],
+                "targets": [
+                    112,
+                    113
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    94,
+                    96,
+                    120,
+                    121
+                ],
+                "targets": [
+                    114,
+                    115
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    137,
+                    138,
+                    141,
+                    142
+                ],
+                "targets": [
+                    139,
+                    140
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    138,
+                    140,
+                    145,
+                    146
+                ],
+                "targets": [
+                    142,
+                    143
+                ]
+            }
+        }
+    ],
+    "5748ce6f01": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    22,
+                    23,
+                    26,
+                    27
+                ],
+                "targets": [
+                    24,
+                    25
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    3,
+                    8,
+                    37,
+                    45
+                ],
+                "targets": [
+                    10,
+                    11
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    31,
+                    32,
+                    35,
+                    36
+                ],
+                "targets": [
+                    33,
+                    34
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    47,
+                    52,
+                    64,
+                    68
+                ],
+                "targets": [
+                    55,
+                    56
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    86,
+                    87,
+                    90,
+                    91
+                ],
+                "targets": [
+                    88,
+                    89
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    64,
+                    68,
+                    128,
+                    131
+                ],
+                "targets": [
+                    72,
+                    73
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    97,
+                    98,
+                    101,
+                    102
+                ],
+                "targets": [
+                    99,
+                    100
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    90,
+                    94,
+                    133,
+                    140
+                ],
+                "targets": [
+                    99,
+                    102
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    132,
+                    133,
+                    136,
+                    137
+                ],
+                "targets": [
+                    134,
+                    135
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    127,
+                    131,
+                    140,
+                    142
+                ],
+                "targets": [
+                    133,
+                    134
+                ]
+            }
+        }
+    ],
+    "c4c04e6d6c": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    25,
+                    26,
+                    29,
+                    30
+                ],
+                "targets": [
+                    27,
+                    28
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    22,
+                    24,
+                    36,
+                    39
+                ],
+                "targets": [
+                    31,
+                    32
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    57,
+                    58,
+                    61,
+                    62
+                ],
+                "targets": [
+                    59,
+                    60
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    40,
+                    42,
+                    129,
+                    133
+                ],
+                "targets": [
+                    53,
+                    54
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    75,
+                    76,
+                    79,
+                    80
+                ],
+                "targets": [
+                    77,
+                    78
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    67,
+                    69,
+                    136,
+                    138
+                ],
+                "targets": [
+                    71,
+                    72
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    117,
+                    118,
+                    121,
+                    122
+                ],
+                "targets": [
+                    119,
+                    120
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    106,
+                    122,
+                    132,
+                    134
+                ],
+                "targets": [
+                    124,
+                    128
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    139,
+                    140,
+                    143,
+                    144
+                ],
+                "targets": [
+                    141,
+                    142
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    121,
+                    123,
+                    134,
+                    135
+                ],
+                "targets": [
+                    124,
+                    132
+                ]
+            }
+        }
+    ],
+    "7831862f02": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    9,
+                    10,
+                    13,
+                    14
+                ],
+                "targets": [
+                    11,
+                    12
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    8,
+                    10,
+                    101,
+                    102
+                ],
+                "targets": [
+                    13,
+                    15
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    47,
+                    48,
+                    51,
+                    52
+                ],
+                "targets": [
+                    49,
+                    50
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    30,
+                    32,
+                    128,
+                    129
+                ],
+                "targets": [
+                    34,
+                    35
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    85,
+                    86,
+                    89,
+                    90
+                ],
+                "targets": [
+                    87,
+                    88
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    61,
+                    63,
+                    77,
+                    78
+                ],
+                "targets": [
+                    65,
+                    66
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    108,
+                    109,
+                    112,
+                    113
+                ],
+                "targets": [
+                    110,
+                    111
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    103,
+                    105,
+                    130,
+                    132
+                ],
+                "targets": [
+                    107,
+                    123
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    139,
+                    140,
+                    143,
+                    144
+                ],
+                "targets": [
+                    141,
+                    142
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    120,
+                    122,
+                    130,
+                    132
+                ],
+                "targets": [
+                    123,
+                    124
+                ]
+            }
+        }
+    ],
+    "bde1e479ad": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    20,
+                    21,
+                    24,
+                    25
+                ],
+                "targets": [
+                    22,
+                    23
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    9,
+                    10,
+                    17,
+                    19
+                ],
+                "targets": [
+                    11,
+                    12
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    48,
+                    49,
+                    52,
+                    53
+                ],
+                "targets": [
+                    50,
+                    51
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    59,
+                    60,
+                    140,
+                    145
+                ],
+                "targets": [
+                    66,
+                    67
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    83,
+                    84,
+                    87,
+                    88
+                ],
+                "targets": [
+                    85,
+                    86
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    83,
+                    86,
+                    140,
+                    145
+                ],
+                "targets": [
+                    87,
+                    111
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    94,
+                    95,
+                    98,
+                    99
+                ],
+                "targets": [
+                    96,
+                    97
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    105,
+                    107,
+                    111,
+                    112
+                ],
+                "targets": [
+                    108,
+                    109
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    122,
+                    123,
+                    126,
+                    127
+                ],
+                "targets": [
+                    124,
+                    125
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    124,
+                    126,
+                    133,
+                    135
+                ],
+                "targets": [
+                    129,
+                    130
+                ]
+            }
+        }
+    ],
+    "38d58a7a31": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    20,
+                    21,
+                    24,
+                    25
+                ],
+                "targets": [
+                    22,
+                    23
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    20,
+                    21,
+                    27,
+                    29
+                ],
+                "targets": [
+                    23,
+                    24
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    44,
+                    45,
+                    48,
+                    49
+                ],
+                "targets": [
+                    46,
+                    47
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    32,
+                    35,
+                    40,
+                    41
+                ],
+                "targets": [
+                    37,
+                    38
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    71,
+                    72,
+                    75,
+                    76
+                ],
+                "targets": [
+                    73,
+                    74
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    60,
+                    62,
+                    68,
+                    69
+                ],
+                "targets": [
+                    63,
+                    67
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    106,
+                    107,
+                    110,
+                    111
+                ],
+                "targets": [
+                    108,
+                    109
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    109,
+                    113,
+                    136,
+                    138
+                ],
+                "targets": [
+                    114,
+                    131
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    139,
+                    140,
+                    143,
+                    144
+                ],
+                "targets": [
+                    141,
+                    142
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    129,
+                    131,
+                    138,
+                    139
+                ],
+                "targets": [
+                    132,
+                    133
+                ]
+            }
+        }
+    ],
+    "5ee7c22ba0": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    23,
+                    24,
+                    27,
+                    28
+                ],
+                "targets": [
+                    25,
+                    26
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    15,
+                    23,
+                    134,
+                    144
+                ],
+                "targets": [
+                    32,
+                    33
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    37,
+                    38,
+                    41,
+                    42
+                ],
+                "targets": [
+                    39,
+                    40
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    58,
+                    99,
+                    111,
+                    117
+                ],
+                "targets": [
+                    102,
+                    108
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    68,
+                    69,
+                    72,
+                    73
+                ],
+                "targets": [
+                    70,
+                    71
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    64,
+                    74,
+                    135,
+                    140
+                ],
+                "targets": [
+                    79,
+                    80
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    117,
+                    118,
+                    121,
+                    122
+                ],
+                "targets": [
+                    119,
+                    120
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    97,
+                    121,
+                    131,
+                    134
+                ],
+                "targets": [
+                    127,
+                    128
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    134,
+                    135,
+                    138,
+                    139
+                ],
+                "targets": [
+                    136,
+                    137
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    121,
+                    127,
+                    134,
+                    144
+                ],
+                "targets": [
+                    131,
+                    132
+                ]
+            }
+        }
+    ],
+    "f9f95681fd": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    23,
+                    24,
+                    27,
+                    28
+                ],
+                "targets": [
+                    25,
+                    26
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    27,
+                    35,
+                    48,
+                    52
+                ],
+                "targets": [
+                    43,
+                    44
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    39,
+                    40,
+                    43,
+                    44
+                ],
+                "targets": [
+                    41,
+                    42
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    57,
+                    61,
+                    132,
+                    133
+                ],
+                "targets": [
+                    67,
+                    68
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    74,
+                    75,
+                    78,
+                    79
+                ],
+                "targets": [
+                    76,
+                    77
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    84,
+                    88,
+                    134,
+                    149
+                ],
+                "targets": [
+                    97,
+                    98
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    117,
+                    118,
+                    121,
+                    122
+                ],
+                "targets": [
+                    119,
+                    120
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    100,
+                    103,
+                    128,
+                    130
+                ],
+                "targets": [
+                    106,
+                    107
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    129,
+                    130,
+                    133,
+                    134
+                ],
+                "targets": [
+                    131,
+                    132
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    123,
+                    126,
+                    140,
+                    149
+                ],
+                "targets": [
+                    130,
+                    133
+                ]
+            }
+        }
+    ],
+    "3864514494": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    5,
+                    6,
+                    9,
+                    10
+                ],
+                "targets": [
+                    7,
+                    8
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    8,
+                    13,
+                    131,
+                    134
+                ],
+                "targets": [
+                    17,
+                    18
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    50,
+                    51,
+                    54,
+                    55
+                ],
+                "targets": [
+                    52,
+                    53
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    39,
+                    42,
+                    131,
+                    134
+                ],
+                "targets": [
+                    44,
+                    45
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    73,
+                    74,
+                    77,
+                    78
+                ],
+                "targets": [
+                    75,
+                    76
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    73,
+                    76,
+                    94,
+                    96
+                ],
+                "targets": [
+                    81,
+                    82
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    96,
+                    97,
+                    100,
+                    101
+                ],
+                "targets": [
+                    98,
+                    99
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    92,
+                    124,
+                    130,
+                    138
+                ],
+                "targets": [
+                    126,
+                    127
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    142,
+                    143,
+                    146,
+                    147
+                ],
+                "targets": [
+                    144,
+                    145
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    129,
+                    138,
+                    145,
+                    148
+                ],
+                "targets": [
+                    140,
+                    141
+                ]
+            }
+        }
+    ],
+    "40aec5fffa": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    27,
+                    28,
+                    31,
+                    32
+                ],
+                "targets": [
+                    29,
+                    30
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    8,
+                    12,
+                    96,
+                    99
+                ],
+                "targets": [
+                    14,
+                    15
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    51,
+                    52,
+                    55,
+                    56
+                ],
+                "targets": [
+                    53,
+                    54
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    57,
+                    59,
+                    64,
+                    65
+                ],
+                "targets": [
+                    61,
+                    62
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    80,
+                    81,
+                    84,
+                    85
+                ],
+                "targets": [
+                    82,
+                    83
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    89,
+                    91,
+                    96,
+                    99
+                ],
+                "targets": [
+                    93,
+                    94
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    115,
+                    116,
+                    119,
+                    120
+                ],
+                "targets": [
+                    117,
+                    118
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    96,
+                    99,
+                    131,
+                    135
+                ],
+                "targets": [
+                    100,
+                    101
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    126,
+                    127,
+                    130,
+                    131
+                ],
+                "targets": [
+                    128,
+                    129
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    128,
+                    130,
+                    141,
+                    145
+                ],
+                "targets": [
+                    131,
+                    132
+                ]
+            }
+        }
+    ],
+    "13c3e046d7": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    29,
+                    30,
+                    33,
+                    34
+                ],
+                "targets": [
+                    31,
+                    32
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    25,
+                    29,
+                    136,
+                    139
+                ],
+                "targets": [
+                    132,
+                    133
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    57,
+                    58,
+                    61,
+                    62
+                ],
+                "targets": [
+                    59,
+                    60
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    49,
+                    51,
+                    96,
+                    100
+                ],
+                "targets": [
+                    84,
+                    85
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    89,
+                    90,
+                    93,
+                    94
+                ],
+                "targets": [
+                    91,
+                    92
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    62,
+                    67,
+                    139,
+                    144
+                ],
+                "targets": [
+                    70,
+                    83
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    111,
+                    112,
+                    115,
+                    116
+                ],
+                "targets": [
+                    113,
+                    114
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    108,
+                    113,
+                    128,
+                    129
+                ],
+                "targets": [
+                    117,
+                    119
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    127,
+                    128,
+                    131,
+                    132
+                ],
+                "targets": [
+                    129,
+                    130
+                ]
+            },
+            "low": null
+        }
+    ],
+    "e398684d27": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    28,
+                    29,
+                    32,
+                    33
+                ],
+                "targets": [
+                    30,
+                    31
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    17,
+                    20,
+                    142,
+                    144
+                ],
+                "targets": [
+                    24,
+                    25
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    32,
+                    33,
+                    36,
+                    37
+                ],
+                "targets": [
+                    34,
+                    35
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    30,
+                    33,
+                    144,
+                    147
+                ],
+                "targets": [
+                    35,
+                    36
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    64,
+                    65,
+                    68,
+                    69
+                ],
+                "targets": [
+                    66,
+                    67
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    86,
+                    88,
+                    143,
+                    144
+                ],
+                "targets": [
+                    90,
+                    91
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    112,
+                    113,
+                    116,
+                    117
+                ],
+                "targets": [
+                    114,
+                    115
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    104,
+                    105,
+                    134,
+                    135
+                ],
+                "targets": [
+                    107,
+                    108
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    130,
+                    131,
+                    134,
+                    135
+                ],
+                "targets": [
+                    132,
+                    133
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    137,
+                    139,
+                    144,
+                    147
+                ],
+                "targets": [
+                    142,
+                    143
+                ]
+            }
+        }
+    ],
+    "a8bf42d646": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    7,
+                    8,
+                    11,
+                    12
+                ],
+                "targets": [
+                    9,
+                    10
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    16,
+                    19,
+                    32,
+                    33
+                ],
+                "targets": [
+                    25,
+                    26
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    34,
+                    35,
+                    38,
+                    39
+                ],
+                "targets": [
+                    36,
+                    37
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    55,
+                    57,
+                    62,
+                    65
+                ],
+                "targets": [
+                    58,
+                    59
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    61,
+                    62,
+                    65,
+                    66
+                ],
+                "targets": [
+                    63,
+                    64
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    73,
+                    79,
+                    120,
+                    124
+                ],
+                "targets": [
+                    81,
+                    93
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    104,
+                    105,
+                    108,
+                    109
+                ],
+                "targets": [
+                    106,
+                    107
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    104,
+                    106,
+                    142,
+                    143
+                ],
+                "targets": [
+                    109,
+                    112
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    130,
+                    131,
+                    134,
+                    135
+                ],
+                "targets": [
+                    132,
+                    133
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    126,
+                    129,
+                    142,
+                    143
+                ],
+                "targets": [
+                    132,
+                    133
+                ]
+            }
+        }
+    ],
+    "45b0dac5e3": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    9,
+                    10,
+                    13,
+                    14
+                ],
+                "targets": [
+                    11,
+                    12
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    16,
+                    19,
+                    133,
+                    134
+                ],
+                "targets": [
+                    24,
+                    25
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    59,
+                    60,
+                    63,
+                    64
+                ],
+                "targets": [
+                    61,
+                    62
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    33,
+                    97,
+                    128,
+                    131
+                ],
+                "targets": [
+                    107,
+                    108
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    75,
+                    76,
+                    79,
+                    80
+                ],
+                "targets": [
+                    77,
+                    78
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    80,
+                    85,
+                    143,
+                    146
+                ],
+                "targets": [
+                    90,
+                    91
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    94,
+                    95,
+                    98,
+                    99
+                ],
+                "targets": [
+                    96,
+                    97
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    101,
+                    104,
+                    128,
+                    131
+                ],
+                "targets": [
+                    112,
+                    113
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    141,
+                    142,
+                    145,
+                    146
+                ],
+                "targets": [
+                    143,
+                    144
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    120,
+                    131,
+                    144,
+                    145
+                ],
+                "targets": [
+                    134,
+                    135
+                ]
+            }
+        }
+    ],
+    "31a2c91c43": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    16,
+                    17,
+                    20,
+                    21
+                ],
+                "targets": [
+                    18,
+                    19
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    9,
+                    16,
+                    143,
+                    144
+                ],
+                "targets": [
+                    23,
+                    24
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    50,
+                    51,
+                    54,
+                    55
+                ],
+                "targets": [
+                    52,
+                    53
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    48,
+                    55,
+                    128,
+                    136
+                ],
+                "targets": [
+                    63,
+                    64
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    73,
+                    74,
+                    77,
+                    78
+                ],
+                "targets": [
+                    75,
+                    76
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    77,
+                    81,
+                    128,
+                    136
+                ],
+                "targets": [
+                    89,
+                    90
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    112,
+                    113,
+                    116,
+                    117
+                ],
+                "targets": [
+                    114,
+                    115
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    115,
+                    117,
+                    143,
+                    144
+                ],
+                "targets": [
+                    122,
+                    123
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    141,
+                    142,
+                    145,
+                    146
+                ],
+                "targets": [
+                    143,
+                    144
+                ]
+            },
+            "low": null
+        }
+    ],
+    "e7af285f7d": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    12,
+                    13,
+                    16,
+                    17
+                ],
+                "targets": [
+                    14,
+                    15
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    6,
+                    17,
+                    24,
+                    28
+                ],
+                "targets": [
+                    20,
+                    21
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    38,
+                    39,
+                    42,
+                    43
+                ],
+                "targets": [
+                    40,
+                    41
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    54,
+                    62,
+                    70,
+                    74
+                ],
+                "targets": [
+                    67,
+                    68
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    63,
+                    64,
+                    67,
+                    68
+                ],
+                "targets": [
+                    65,
+                    66
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    80,
+                    81,
+                    128,
+                    131
+                ],
+                "targets": [
+                    83,
+                    84
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    100,
+                    101,
+                    104,
+                    105
+                ],
+                "targets": [
+                    102,
+                    103
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    114,
+                    117,
+                    125,
+                    128
+                ],
+                "targets": [
+                    119,
+                    120
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    126,
+                    127,
+                    130,
+                    131
+                ],
+                "targets": [
+                    128,
+                    129
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    126,
+                    129,
+                    135,
+                    144
+                ],
+                "targets": [
+                    131,
+                    132
+                ]
+            }
+        }
+    ],
+    "286b55a2bf": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    2,
+                    3,
+                    6,
+                    7
+                ],
+                "targets": [
+                    4,
+                    5
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    23,
+                    25,
+                    128,
+                    131
+                ],
+                "targets": [
+                    29,
+                    30
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    56,
+                    57,
+                    60,
+                    61
+                ],
+                "targets": [
+                    58,
+                    59
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    52,
+                    58,
+                    138,
+                    141
+                ],
+                "targets": [
+                    64,
+                    65
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    64,
+                    65,
+                    68,
+                    69
+                ],
+                "targets": [
+                    66,
+                    67
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    67,
+                    69,
+                    137,
+                    145
+                ],
+                "targets": [
+                    72,
+                    73
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    115,
+                    116,
+                    119,
+                    120
+                ],
+                "targets": [
+                    117,
+                    118
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    92,
+                    96,
+                    101,
+                    104
+                ],
+                "targets": [
+                    98,
+                    99
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    140,
+                    141,
+                    144,
+                    145
+                ],
+                "targets": [
+                    142,
+                    143
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    125,
+                    128,
+                    136,
+                    137
+                ],
+                "targets": [
+                    131,
+                    132
+                ]
+            }
+        }
+    ],
+    "7bc286c1b6": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    28,
+                    29,
+                    32,
+                    33
+                ],
+                "targets": [
+                    30,
+                    31
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    15,
+                    79,
+                    119,
+                    121
+                ],
+                "targets": [
+                    81,
+                    82
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    47,
+                    48,
+                    51,
+                    52
+                ],
+                "targets": [
+                    49,
+                    50
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    50,
+                    54,
+                    138,
+                    139
+                ],
+                "targets": [
+                    71,
+                    72
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    82,
+                    83,
+                    86,
+                    87
+                ],
+                "targets": [
+                    84,
+                    85
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    80,
+                    81,
+                    96,
+                    114
+                ],
+                "targets": [
+                    84,
+                    85
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    97,
+                    98,
+                    101,
+                    102
+                ],
+                "targets": [
+                    99,
+                    100
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    92,
+                    95,
+                    138,
+                    139
+                ],
+                "targets": [
+                    114,
+                    115
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    125,
+                    126,
+                    129,
+                    130
+                ],
+                "targets": [
+                    127,
+                    128
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    128,
+                    130,
+                    144,
+                    149
+                ],
+                "targets": [
+                    134,
+                    135
+                ]
+            }
+        }
+    ],
+    "f3685d06a9": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    5,
+                    6,
+                    9,
+                    10
+                ],
+                "targets": [
+                    7,
+                    8
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    22,
+                    25,
+                    70,
+                    110
+                ],
+                "targets": [
+                    29,
+                    30
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    51,
+                    52,
+                    55,
+                    56
+                ],
+                "targets": [
+                    53,
+                    54
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    58,
+                    61,
+                    131,
+                    143
+                ],
+                "targets": [
+                    63,
+                    64
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    60,
+                    61,
+                    64,
+                    65
+                ],
+                "targets": [
+                    62,
+                    63
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    73,
+                    76,
+                    97,
+                    100
+                ],
+                "targets": [
+                    81,
+                    82
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    97,
+                    98,
+                    101,
+                    102
+                ],
+                "targets": [
+                    99,
+                    100
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    99,
+                    102,
+                    123,
+                    141
+                ],
+                "targets": [
+                    105,
+                    106
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    125,
+                    126,
+                    129,
+                    130
+                ],
+                "targets": [
+                    127,
+                    128
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    141,
+                    142,
+                    147,
+                    149
+                ],
+                "targets": [
+                    143,
+                    146
+                ]
+            }
+        }
+    ],
+    "b0a08200c9": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    10,
+                    11,
+                    14,
+                    15
+                ],
+                "targets": [
+                    12,
+                    13
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    6,
+                    7,
+                    130,
+                    135
+                ],
+                "targets": [
+                    9,
+                    16
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    36,
+                    37,
+                    40,
+                    41
+                ],
+                "targets": [
+                    38,
+                    39
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    41,
+                    42,
+                    48,
+                    49
+                ],
+                "targets": [
+                    45,
+                    46
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    60,
+                    61,
+                    64,
+                    65
+                ],
+                "targets": [
+                    62,
+                    63
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    68,
+                    70,
+                    97,
+                    98
+                ],
+                "targets": [
+                    73,
+                    89
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    95,
+                    96,
+                    99,
+                    100
+                ],
+                "targets": [
+                    97,
+                    98
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    100,
+                    102,
+                    107,
+                    110
+                ],
+                "targets": [
+                    104,
+                    105
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    127,
+                    128,
+                    131,
+                    132
+                ],
+                "targets": [
+                    129,
+                    130
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    133,
+                    136,
+                    146,
+                    147
+                ],
+                "targets": [
+                    139,
+                    144
+                ]
+            }
+        }
+    ],
+    "825d228aec": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    24,
+                    25,
+                    28,
+                    29
+                ],
+                "targets": [
+                    26,
+                    27
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    21,
+                    36,
+                    131,
+                    140
+                ],
+                "targets": [
+                    42,
+                    43
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    42,
+                    43,
+                    46,
+                    47
+                ],
+                "targets": [
+                    44,
+                    45
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    42,
+                    44,
+                    136,
+                    142
+                ],
+                "targets": [
+                    51,
+                    52
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    80,
+                    81,
+                    84,
+                    85
+                ],
+                "targets": [
+                    82,
+                    83
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    83,
+                    86,
+                    130,
+                    141
+                ],
+                "targets": [
+                    88,
+                    91
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    108,
+                    109,
+                    112,
+                    113
+                ],
+                "targets": [
+                    110,
+                    111
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    91,
+                    92,
+                    136,
+                    142
+                ],
+                "targets": [
+                    96,
+                    97
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    132,
+                    133,
+                    136,
+                    137
+                ],
+                "targets": [
+                    134,
+                    135
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    135,
+                    137,
+                    146,
+                    148
+                ],
+                "targets": [
+                    143,
+                    144
+                ]
+            }
+        }
+    ],
+    "a980334473": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    22,
+                    23,
+                    26,
+                    27
+                ],
+                "targets": [
+                    24,
+                    25
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    29,
+                    31,
+                    133,
+                    134
+                ],
+                "targets": [
+                    37,
+                    38
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    59,
+                    60,
+                    63,
+                    64
+                ],
+                "targets": [
+                    61,
+                    62
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    40,
+                    44,
+                    133,
+                    134
+                ],
+                "targets": [
+                    52,
+                    53
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    76,
+                    77,
+                    80,
+                    81
+                ],
+                "targets": [
+                    78,
+                    79
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    84,
+                    88,
+                    135,
+                    147
+                ],
+                "targets": [
+                    91,
+                    92
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    108,
+                    109,
+                    112,
+                    113
+                ],
+                "targets": [
+                    110,
+                    111
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    118,
+                    121,
+                    131,
+                    149
+                ],
+                "targets": [
+                    125,
+                    126
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    125,
+                    126,
+                    129,
+                    130
+                ],
+                "targets": [
+                    127,
+                    128
+                ]
+            },
+            "low": null
+        }
+    ],
+    "f2dc06b1d2": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    8,
+                    9,
+                    12,
+                    13
+                ],
+                "targets": [
+                    10,
+                    11
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    18,
+                    23,
+                    129,
+                    133
+                ],
+                "targets": [
+                    24,
+                    25
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    40,
+                    41,
+                    44,
+                    45
+                ],
+                "targets": [
+                    42,
+                    43
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    38,
+                    41,
+                    65,
+                    68
+                ],
+                "targets": [
+                    45,
+                    46
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    78,
+                    79,
+                    82,
+                    83
+                ],
+                "targets": [
+                    80,
+                    81
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    88,
+                    92,
+                    129,
+                    133
+                ],
+                "targets": [
+                    95,
+                    96
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    112,
+                    113,
+                    116,
+                    117
+                ],
+                "targets": [
+                    114,
+                    115
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    103,
+                    110,
+                    137,
+                    148
+                ],
+                "targets": [
+                    113,
+                    114
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    140,
+                    141,
+                    144,
+                    145
+                ],
+                "targets": [
+                    142,
+                    143
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    124,
+                    128,
+                    135,
+                    139
+                ],
+                "targets": [
+                    131,
+                    132
+                ]
+            }
+        }
+    ],
+    "5942004064": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    12,
+                    13,
+                    16,
+                    17
+                ],
+                "targets": [
+                    14,
+                    15
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    14,
+                    49,
+                    128,
+                    130
+                ],
+                "targets": [
+                    59,
+                    60
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    33,
+                    34,
+                    37,
+                    38
+                ],
+                "targets": [
+                    35,
+                    36
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    42,
+                    74,
+                    128,
+                    130
+                ],
+                "targets": [
+                    107,
+                    108
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    84,
+                    85,
+                    88,
+                    89
+                ],
+                "targets": [
+                    86,
+                    87
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    70,
+                    72,
+                    137,
+                    139
+                ],
+                "targets": [
+                    134,
+                    135
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    110,
+                    111,
+                    114,
+                    115
+                ],
+                "targets": [
+                    112,
+                    113
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    98,
+                    100,
+                    124,
+                    126
+                ],
+                "targets": [
+                    103,
+                    112
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    133,
+                    134,
+                    137,
+                    138
+                ],
+                "targets": [
+                    135,
+                    136
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    123,
+                    125,
+                    142,
+                    144
+                ],
+                "targets": [
+                    127,
+                    128
+                ]
+            }
+        }
+    ],
+    "25f3b7a318": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    8,
+                    9,
+                    12,
+                    13
+                ],
+                "targets": [
+                    10,
+                    11
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    15,
+                    18,
+                    32,
+                    37
+                ],
+                "targets": [
+                    21,
+                    22
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    45,
+                    46,
+                    49,
+                    50
+                ],
+                "targets": [
+                    47,
+                    48
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    56,
+                    60,
+                    72,
+                    76
+                ],
+                "targets": [
+                    65,
+                    66
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    79,
+                    80,
+                    83,
+                    84
+                ],
+                "targets": [
+                    81,
+                    82
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    75,
+                    77,
+                    128,
+                    138
+                ],
+                "targets": [
+                    79,
+                    80
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    114,
+                    115,
+                    118,
+                    119
+                ],
+                "targets": [
+                    116,
+                    117
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    107,
+                    109,
+                    131,
+                    134
+                ],
+                "targets": [
+                    112,
+                    113
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    120,
+                    121,
+                    124,
+                    125
+                ],
+                "targets": [
+                    122,
+                    123
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    121,
+                    126,
+                    143,
+                    147
+                ],
+                "targets": [
+                    138,
+                    139
+                ]
+            }
+        }
+    ],
+    "bcd2436daf": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    10,
+                    11,
+                    14,
+                    15
+                ],
+                "targets": [
+                    12,
+                    13
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    8,
+                    13,
+                    136,
+                    139
+                ],
+                "targets": [
+                    16,
+                    17
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    59,
+                    60,
+                    63,
+                    64
+                ],
+                "targets": [
+                    61,
+                    62
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    54,
+                    56,
+                    139,
+                    140
+                ],
+                "targets": [
+                    66,
+                    67
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    67,
+                    68,
+                    71,
+                    72
+                ],
+                "targets": [
+                    69,
+                    70
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    65,
+                    70,
+                    134,
+                    137
+                ],
+                "targets": [
+                    75,
+                    76
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    103,
+                    104,
+                    107,
+                    108
+                ],
+                "targets": [
+                    105,
+                    106
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    116,
+                    121,
+                    128,
+                    133
+                ],
+                "targets": [
+                    122,
+                    123
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    126,
+                    127,
+                    130,
+                    131
+                ],
+                "targets": [
+                    128,
+                    129
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    134,
+                    138,
+                    143,
+                    148
+                ],
+                "targets": [
+                    140,
+                    141
+                ]
+            }
+        }
+    ],
+    "f3d64c30f8": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    9,
+                    10,
+                    13,
+                    14
+                ],
+                "targets": [
+                    11,
+                    12
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    27,
+                    30,
+                    128,
+                    133
+                ],
+                "targets": [
+                    34,
+                    35
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    47,
+                    48,
+                    51,
+                    52
+                ],
+                "targets": [
+                    49,
+                    50
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    47,
+                    51,
+                    69,
+                    72
+                ],
+                "targets": [
+                    53,
+                    54
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    87,
+                    88,
+                    91,
+                    92
+                ],
+                "targets": [
+                    89,
+                    90
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    79,
+                    83,
+                    107,
+                    109
+                ],
+                "targets": [
+                    86,
+                    87
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    105,
+                    106,
+                    109,
+                    110
+                ],
+                "targets": [
+                    107,
+                    108
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    98,
+                    100,
+                    104,
+                    107
+                ],
+                "targets": [
+                    101,
+                    102
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    124,
+                    125,
+                    128,
+                    129
+                ],
+                "targets": [
+                    126,
+                    127
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    128,
+                    133,
+                    137,
+                    140
+                ],
+                "targets": [
+                    135,
+                    136
+                ]
+            }
+        }
+    ],
+    "0d2ee665be": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    24,
+                    25,
+                    28,
+                    29
+                ],
+                "targets": [
+                    26,
+                    27
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    19,
+                    20,
+                    143,
+                    146
+                ],
+                "targets": [
+                    23,
+                    24
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    54,
+                    55,
+                    58,
+                    59
+                ],
+                "targets": [
+                    56,
+                    57
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    33,
+                    35,
+                    43,
+                    44
+                ],
+                "targets": [
+                    39,
+                    40
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    80,
+                    81,
+                    84,
+                    85
+                ],
+                "targets": [
+                    82,
+                    83
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    60,
+                    61,
+                    65,
+                    67
+                ],
+                "targets": [
+                    62,
+                    63
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    110,
+                    111,
+                    114,
+                    115
+                ],
+                "targets": [
+                    112,
+                    113
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    102,
+                    104,
+                    113,
+                    115
+                ],
+                "targets": [
+                    106,
+                    107
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    135,
+                    136,
+                    139,
+                    140
+                ],
+                "targets": [
+                    137,
+                    138
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    138,
+                    141,
+                    146,
+                    149
+                ],
+                "targets": [
+                    142,
+                    143
+                ]
+            }
+        }
+    ],
+    "3db0a1c8f3": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    1,
+                    2,
+                    5,
+                    6
+                ],
+                "targets": [
+                    3,
+                    4
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    19,
+                    24,
+                    128,
+                    130
+                ],
+                "targets": [
+                    26,
+                    32
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    48,
+                    49,
+                    52,
+                    53
+                ],
+                "targets": [
+                    50,
+                    51
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    32,
+                    35,
+                    131,
+                    148
+                ],
+                "targets": [
+                    37,
+                    38
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    80,
+                    81,
+                    84,
+                    85
+                ],
+                "targets": [
+                    82,
+                    83
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    61,
+                    64,
+                    83,
+                    90
+                ],
+                "targets": [
+                    67,
+                    68
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    113,
+                    114,
+                    117,
+                    118
+                ],
+                "targets": [
+                    115,
+                    116
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    105,
+                    109,
+                    119,
+                    121
+                ],
+                "targets": [
+                    112,
+                    117
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    126,
+                    127,
+                    130,
+                    131
+                ],
+                "targets": [
+                    128,
+                    129
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    136,
+                    143,
+                    147,
+                    148
+                ],
+                "targets": [
+                    144,
+                    145
+                ]
+            }
+        }
+    ],
+    "ac48a9b736": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    10,
+                    11,
+                    14,
+                    15
+                ],
+                "targets": [
+                    12,
+                    13
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    2,
+                    19,
+                    144,
+                    147
+                ],
+                "targets": [
+                    140,
+                    141
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    44,
+                    45,
+                    48,
+                    49
+                ],
+                "targets": [
+                    46,
+                    47
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    59,
+                    62,
+                    72,
+                    74
+                ],
+                "targets": [
+                    64,
+                    65
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    71,
+                    72,
+                    75,
+                    76
+                ],
+                "targets": [
+                    73,
+                    74
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    83,
+                    89,
+                    96,
+                    98
+                ],
+                "targets": [
+                    91,
+                    92
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    116,
+                    117,
+                    120,
+                    121
+                ],
+                "targets": [
+                    118,
+                    119
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    112,
+                    117,
+                    128,
+                    130
+                ],
+                "targets": [
+                    119,
+                    120
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    135,
+                    136,
+                    139,
+                    140
+                ],
+                "targets": [
+                    137,
+                    138
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    122,
+                    127,
+                    135,
+                    138
+                ],
+                "targets": [
+                    132,
+                    133
+                ]
+            }
+        }
+    ],
+    "c5439f4607": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    5,
+                    6,
+                    9,
+                    10
+                ],
+                "targets": [
+                    7,
+                    8
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    16,
+                    18,
+                    59,
+                    61
+                ],
+                "targets": [
+                    20,
+                    55
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    42,
+                    43,
+                    46,
+                    47
+                ],
+                "targets": [
+                    44,
+                    45
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    53,
+                    55,
+                    61,
+                    62
+                ],
+                "targets": [
+                    59,
+                    60
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    78,
+                    79,
+                    82,
+                    83
+                ],
+                "targets": [
+                    80,
+                    81
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    80,
+                    105,
+                    123,
+                    124
+                ],
+                "targets": [
+                    107,
+                    108
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    107,
+                    108,
+                    111,
+                    112
+                ],
+                "targets": [
+                    109,
+                    110
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    107,
+                    109,
+                    144,
+                    149
+                ],
+                "targets": [
+                    111,
+                    138
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    132,
+                    133,
+                    136,
+                    137
+                ],
+                "targets": [
+                    134,
+                    135
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    120,
+                    122,
+                    128,
+                    131
+                ],
+                "targets": [
+                    123,
+                    125
+                ]
+            }
+        }
+    ],
+    "578511c8a9": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    21,
+                    22,
+                    25,
+                    26
+                ],
+                "targets": [
+                    23,
+                    24
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    17,
+                    21,
+                    32,
+                    34
+                ],
+                "targets": [
+                    29,
+                    30
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    51,
+                    52,
+                    55,
+                    56
+                ],
+                "targets": [
+                    53,
+                    54
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    59,
+                    61,
+                    68,
+                    71
+                ],
+                "targets": [
+                    64,
+                    65
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    67,
+                    68,
+                    71,
+                    72
+                ],
+                "targets": [
+                    69,
+                    70
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    84,
+                    93,
+                    100,
+                    102
+                ],
+                "targets": [
+                    96,
+                    97
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    107,
+                    108,
+                    111,
+                    112
+                ],
+                "targets": [
+                    109,
+                    110
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    105,
+                    107,
+                    112,
+                    115
+                ],
+                "targets": [
+                    109,
+                    110
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    127,
+                    128,
+                    131,
+                    132
+                ],
+                "targets": [
+                    129,
+                    130
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    122,
+                    123,
+                    129,
+                    135
+                ],
+                "targets": [
+                    124,
+                    125
+                ]
+            }
+        }
+    ],
+    "d755b3d9d8": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    25,
+                    26,
+                    29,
+                    30
+                ],
+                "targets": [
+                    27,
+                    28
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    6,
+                    9,
+                    128,
+                    147
+                ],
+                "targets": [
+                    16,
+                    17
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    38,
+                    39,
+                    42,
+                    43
+                ],
+                "targets": [
+                    40,
+                    41
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    54,
+                    59,
+                    96,
+                    99
+                ],
+                "targets": [
+                    65,
+                    66
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    65,
+                    66,
+                    69,
+                    70
+                ],
+                "targets": [
+                    67,
+                    68
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    89,
+                    94,
+                    139,
+                    142
+                ],
+                "targets": [
+                    104,
+                    105
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    96,
+                    97,
+                    100,
+                    101
+                ],
+                "targets": [
+                    98,
+                    99
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    114,
+                    118,
+                    128,
+                    147
+                ],
+                "targets": [
+                    120,
+                    121
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    124,
+                    125,
+                    128,
+                    129
+                ],
+                "targets": [
+                    126,
+                    127
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    131,
+                    134,
+                    144,
+                    149
+                ],
+                "targets": [
+                    138,
+                    139
+                ]
+            }
+        }
+    ],
+    "99fa5c25e1": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    3,
+                    4,
+                    7,
+                    8
+                ],
+                "targets": [
+                    5,
+                    6
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    16,
+                    18,
+                    32,
+                    35
+                ],
+                "targets": [
+                    23,
+                    24
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    39,
+                    40,
+                    43,
+                    44
+                ],
+                "targets": [
+                    41,
+                    42
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    53,
+                    55,
+                    64,
+                    66
+                ],
+                "targets": [
+                    58,
+                    59
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    84,
+                    85,
+                    88,
+                    89
+                ],
+                "targets": [
+                    86,
+                    87
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    88,
+                    90,
+                    106,
+                    108
+                ],
+                "targets": [
+                    93,
+                    95
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    118,
+                    119,
+                    122,
+                    123
+                ],
+                "targets": [
+                    120,
+                    121
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    113,
+                    119,
+                    125,
+                    126
+                ],
+                "targets": [
+                    123,
+                    124
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    121,
+                    122,
+                    125,
+                    126
+                ],
+                "targets": [
+                    123,
+                    124
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    133,
+                    136,
+                    147,
+                    148
+                ],
+                "targets": [
+                    137,
+                    138
+                ]
+            }
+        }
+    ],
+    "09c1414f1b": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    3,
+                    4,
+                    7,
+                    8
+                ],
+                "targets": [
+                    5,
+                    6
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    21,
+                    23,
+                    30,
+                    32
+                ],
+                "targets": [
+                    27,
+                    28
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    45,
+                    46,
+                    49,
+                    50
+                ],
+                "targets": [
+                    47,
+                    48
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    38,
+                    41,
+                    96,
+                    98
+                ],
+                "targets": [
+                    43,
+                    44
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    87,
+                    88,
+                    91,
+                    92
+                ],
+                "targets": [
+                    89,
+                    90
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    71,
+                    73,
+                    80,
+                    83
+                ],
+                "targets": [
+                    75,
+                    76
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    101,
+                    102,
+                    105,
+                    106
+                ],
+                "targets": [
+                    103,
+                    104
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    96,
+                    98,
+                    103,
+                    105
+                ],
+                "targets": [
+                    100,
+                    101
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    136,
+                    137,
+                    140,
+                    141
+                ],
+                "targets": [
+                    138,
+                    139
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    141,
+                    143,
+                    147,
+                    149
+                ],
+                "targets": [
+                    145,
+                    146
+                ]
+            }
+        }
+    ],
+    "5f99900f09": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    25,
+                    26,
+                    29,
+                    30
+                ],
+                "targets": [
+                    27,
+                    28
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    22,
+                    23,
+                    128,
+                    129
+                ],
+                "targets": [
+                    24,
+                    25
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    31,
+                    32,
+                    35,
+                    36
+                ],
+                "targets": [
+                    33,
+                    34
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    45,
+                    47,
+                    64,
+                    65
+                ],
+                "targets": [
+                    49,
+                    50
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    89,
+                    90,
+                    93,
+                    94
+                ],
+                "targets": [
+                    91,
+                    92
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    83,
+                    86,
+                    113,
+                    115
+                ],
+                "targets": [
+                    87,
+                    88
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    98,
+                    99,
+                    102,
+                    103
+                ],
+                "targets": [
+                    100,
+                    101
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    112,
+                    114,
+                    128,
+                    129
+                ],
+                "targets": [
+                    116,
+                    117
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    142,
+                    143,
+                    146,
+                    147
+                ],
+                "targets": [
+                    144,
+                    145
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    122,
+                    124,
+                    128,
+                    129
+                ],
+                "targets": [
+                    126,
+                    127
+                ]
+            }
+        }
+    ],
+    "9071e139d9": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    28,
+                    29,
+                    32,
+                    33
+                ],
+                "targets": [
+                    30,
+                    31
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    12,
+                    17,
+                    32,
+                    36
+                ],
+                "targets": [
+                    21,
+                    22
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    54,
+                    55,
+                    58,
+                    59
+                ],
+                "targets": [
+                    56,
+                    57
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    41,
+                    48,
+                    64,
+                    69
+                ],
+                "targets": [
+                    53,
+                    54
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    80,
+                    81,
+                    84,
+                    85
+                ],
+                "targets": [
+                    82,
+                    83
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    62,
+                    66,
+                    96,
+                    100
+                ],
+                "targets": [
+                    75,
+                    76
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    112,
+                    113,
+                    116,
+                    117
+                ],
+                "targets": [
+                    114,
+                    115
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    98,
+                    102,
+                    120,
+                    124
+                ],
+                "targets": [
+                    111,
+                    112
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    135,
+                    136,
+                    139,
+                    140
+                ],
+                "targets": [
+                    137,
+                    138
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    123,
+                    126,
+                    136,
+                    140
+                ],
+                "targets": [
+                    131,
+                    132
+                ]
+            }
+        }
+    ],
+    "6115eddb86": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    4,
+                    5,
+                    8,
+                    9
+                ],
+                "targets": [
+                    6,
+                    7
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    15,
+                    18,
+                    35,
+                    39
+                ],
+                "targets": [
+                    24,
+                    25
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    44,
+                    45,
+                    48,
+                    49
+                ],
+                "targets": [
+                    46,
+                    47
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    38,
+                    44,
+                    147,
+                    149
+                ],
+                "targets": [
+                    79,
+                    80
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    74,
+                    75,
+                    78,
+                    79
+                ],
+                "targets": [
+                    76,
+                    77
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    67,
+                    68,
+                    131,
+                    135
+                ],
+                "targets": [
+                    71,
+                    72
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    117,
+                    118,
+                    121,
+                    122
+                ],
+                "targets": [
+                    119,
+                    120
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    119,
+                    122,
+                    128,
+                    148
+                ],
+                "targets": [
+                    124,
+                    125
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    128,
+                    129,
+                    132,
+                    133
+                ],
+                "targets": [
+                    130,
+                    131
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    120,
+                    123,
+                    128,
+                    148
+                ],
+                "targets": [
+                    124,
+                    125
+                ]
+            }
+        }
+    ],
+    "27dd4da69e": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    28,
+                    29,
+                    32,
+                    33
+                ],
+                "targets": [
+                    30,
+                    31
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    4,
+                    7,
+                    128,
+                    133
+                ],
+                "targets": [
+                    19,
+                    20
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    48,
+                    49,
+                    52,
+                    53
+                ],
+                "targets": [
+                    50,
+                    51
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    41,
+                    43,
+                    148,
+                    149
+                ],
+                "targets": [
+                    49,
+                    50
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    70,
+                    71,
+                    74,
+                    75
+                ],
+                "targets": [
+                    72,
+                    73
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    69,
+                    71,
+                    77,
+                    79
+                ],
+                "targets": [
+                    73,
+                    74
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    114,
+                    115,
+                    118,
+                    119
+                ],
+                "targets": [
+                    116,
+                    117
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    113,
+                    118,
+                    128,
+                    133
+                ],
+                "targets": [
+                    120,
+                    121
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    120,
+                    121,
+                    124,
+                    125
+                ],
+                "targets": [
+                    122,
+                    123
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    132,
+                    133,
+                    138,
+                    140
+                ],
+                "targets": [
+                    135,
+                    136
+                ]
+            }
+        }
+    ],
+    "c49a8c6cff": [
+        {
+            "window_index": 0,
+            "high": {
+                "source_sequence": [
+                    22,
+                    23,
+                    26,
+                    27
+                ],
+                "targets": [
+                    24,
+                    25
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    2,
+                    9,
+                    20,
+                    23
+                ],
+                "targets": [
+                    14,
+                    15
+                ]
+            }
+        },
+        {
+            "window_index": 1,
+            "high": {
+                "source_sequence": [
+                    39,
+                    40,
+                    43,
+                    44
+                ],
+                "targets": [
+                    41,
+                    42
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    47,
+                    52,
+                    64,
+                    69
+                ],
+                "targets": [
+                    59,
+                    60
+                ]
+            }
+        },
+        {
+            "window_index": 2,
+            "high": {
+                "source_sequence": [
+                    72,
+                    73,
+                    76,
+                    77
+                ],
+                "targets": [
+                    74,
+                    75
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    65,
+                    69,
+                    75,
+                    78
+                ],
+                "targets": [
+                    72,
+                    73
+                ]
+            }
+        },
+        {
+            "window_index": 3,
+            "high": {
+                "source_sequence": [
+                    94,
+                    95,
+                    98,
+                    99
+                ],
+                "targets": [
+                    96,
+                    97
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    95,
+                    99,
+                    128,
+                    131
+                ],
+                "targets": [
+                    106,
+                    107
+                ]
+            }
+        },
+        {
+            "window_index": 4,
+            "high": {
+                "source_sequence": [
+                    123,
+                    124,
+                    127,
+                    128
+                ],
+                "targets": [
+                    125,
+                    126
+                ]
+            },
+            "low": {
+                "source_sequence": [
+                    128,
+                    131,
+                    142,
+                    145
+                ],
+                "targets": [
+                    135,
+                    136
+                ]
+            }
+        }
+    ]
+}

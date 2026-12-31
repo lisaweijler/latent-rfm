@@ -1,0 +1,70 @@
+# Training config of the released RGB decoder (see checkpoints/MANIFEST.md).
+# Set the dataset paths (train.data_dpath / scannetpp_data_dpath / re10k_data_dpath) and
+# mae_rgb.dino_ckpt_path before training.
+experiment_name: rgb_head_vitb
+train:
+  data_dpath: /path/to/scannetpp_subsampled
+  scannetpp_data_dpath: /path/to/scannetpp_subsampled
+  re10k_data_dpath: /path/to/re10k_chunks
+  batch_size: 8
+  num_workers: 8
+  init_lr: 0.0002
+  weight_decay: 0.0
+  max_grad_norm: 0.0
+  use_ema: true
+  ema_decay: 0.9978
+  log_interval_steps: 50
+  log_vis_freq_step: 500
+  val_interval_steps: 5000
+  save_interval_steps: 2500
+  use_wandb: true
+mae_rgb:
+  hidden_size: 768
+  num_layers: 12
+  num_heads: 12
+  mlp_dim: 3072
+  patch_size: 14
+  base_image_size: 504
+  dropout: 0.0
+  max_steps: 200000
+  warmup_steps: 5000
+  decay_end_step: 100000
+  final_lr: 2.0e-05
+  betas:
+  - 0.9
+  - 0.95
+  recon_weight: 1.0
+  lpips_weight: 1.0
+  lpips_start_step: 0
+  disc_weight: 0.75
+  disc_update_start_step: 8000
+  disc_start_step: 12000
+  adaptive_weight: true
+  max_d_weight: 10000.0
+  disc_updates: 1
+  disc_crop: 224
+  disc_quantize_fake: true
+  dino_ckpt_path: /path/to/dino_deitsmall8_pretrain.pth
+  disc_ks: 9
+  disc_spec_norm: true
+  disc_lr: 0.0002
+  disc_weight_decay: 0.0
+  disc_warmup_steps: 2000
+  disc_decay_end_step: 60000
+  disc_final_lr: 2.0e-05
+  diffaug_prob: 1.0
+  val_max_batches: 40
+  num_vis_images: 4
+  keep_last_checkpoints: 3
+dataset:
+  seq_lens:
+  - 5
+  - 4
+  - 3
+  - 2
+  re10k_sampling_prob: 0.5
+  canonical_img_h: 294
+  canonical_img_w: 518
+wandb:
+  project: latent-rfm
+  mode: offline

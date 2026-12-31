@@ -1,0 +1,13 @@
+# conda env create -f environment.yml && conda activate latent-rfm
+# then install VGGT (and Depth Anything 3 for the DA3 model) and this package, see README.
+name: latent-rfm
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - torch==2.3.1
+      - torchvision==0.18.1
+      - -r requirements.txt

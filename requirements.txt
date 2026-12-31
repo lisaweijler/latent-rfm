@@ -1,0 +1,24 @@
+# Tested versions (the environment the paper's evaluation ran in).
+# Install torch first for your CUDA version, see README / environment.yml.
+numpy==1.26.4            # VGGT requires numpy<2
+einops==0.8.1
+geoopt @ git+https://github.com/geoopt/geoopt.git@8709777aaa3eda93916c9e4ff8cbcaae46fc79de
+omegaconf==2.3.0
+dacite==1.9.1
+PyYAML==6.0.3
+tqdm==4.67.1
+Pillow==11.3.0
+opencv-python-headless==4.11.0.86   # headless: the plain wheel needs libGL
+scikit-image==0.25.2
+scipy==1.15.3
+matplotlib==3.10.5
+lpips==0.1.4
+torchmetrics==1.8.2      # FID
+torch-fidelity==0.4.0    # needed by torchmetrics' FID
+pandas==2.3.2
+tabulate==0.10.0         # markdown tables
+safetensors==0.6.2
+huggingface_hub==0.34.4
+requests
+wandb                    # training logs; WANDB_MODE=offline to skip
+addict==2.4.0            # Depth Anything 3 (DA3 model only)

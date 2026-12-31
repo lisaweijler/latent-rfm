@@ -1,0 +1,2 @@
+# Optional: 3D scan generation evaluation (scripts/eval_scan_generation.py).
+open3d==0.19.0

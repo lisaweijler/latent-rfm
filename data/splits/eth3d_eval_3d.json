@@ -1,0 +1,197 @@
+{
+  "courtyard": [
+    {
+      "window_index": 0,
+      "low": {
+        "source_sequence": [
+          31,
+          26
+        ],
+        "targets": [
+          27,
+          24
+        ]
+      }
+    }
+  ],
+  "delivery_area": [
+    {
+      "window_index": 0,
+      "low": {
+        "source_sequence": [
+          7,
+          6
+        ],
+        "targets": [
+          8,
+          9
+        ]
+      }
+    }
+  ],
+  "electro": [
+    {
+      "window_index": 0,
+      "low": {
+        "source_sequence": [
+          12,
+          15
+        ],
+        "targets": [
+          13,
+          14
+        ]
+      }
+    }
+  ],
+  "facade": [
+    {
+      "window_index": 0,
+      "low": {
+        "source_sequence": [
+          9,
+          21
+        ],
+        "targets": [
+          13,
+          17
+        ]
+      }
+    }
+  ],
+  "kicker": [
+    {
+      "window_index": 0,
+      "low": {
+        "source_sequence": [
+          7,
+          3
+        ],
+        "targets": [
+          23,
+          22
+        ]
+      }
+    }
+  ],
+  "meadow": [
+    {
+      "window_index": 0,
+      "low": {
+        "source_sequence": [
+          1,
+          12
+        ],
+        "targets": [
+          2,
+          3
+        ]
+      }
+    }
+  ],
+  "office": [
+    {
+      "window_index": 0,
+      "low": {
+        "source_sequence": [
+          1,
+          6
+        ],
+        "targets": [
+          0,
+          20
+        ]
+      }
+    }
+  ],
+  "pipes": [
+    {
+      "window_index": 0,
+      "low": {
+        "source_sequence": [
+          8,
+          0
+        ],
+        "targets": [
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  "playground": [
+    {
+      "window_index": 0,
+      "low": {
+        "source_sequence": [
+          31,
+          11
+        ],
+        "targets": [
+          9,
+          10
+        ]
+      }
+    }
+  ],
+  "relief": [
+    {
+      "window_index": 0,
+      "low": {
+        "source_sequence": [
+          13,
+          18
+        ],
+        "targets": [
+          16,
+          14
+        ]
+      }
+    }
+  ],
+  "relief_2": [
+    {
+      "window_index": 0,
+      "low": {
+        "source_sequence": [
+          17,
+          20
+        ],
+        "targets": [
+          18,
+          19
+        ]
+      }
+    }
+  ],
+  "terrace": [
+    {
+      "window_index": 0,
+      "low": {
+        "source_sequence": [
+          0,
+          2
+        ],
+        "targets": [
+          1,
+          21
+        ]
+      }
+    }
+  ],
+  "terrains": [
+    {
+      "window_index": 0,
+      "low": {
+        "source_sequence": [
+          13,
+          9
+        ],
+        "targets": [
+          12,
+          11
+        ]
+      }
+    }
+  ]
+}

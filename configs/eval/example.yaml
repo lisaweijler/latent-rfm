@@ -1,0 +1,182 @@
+# Sweep file for the eval_pipeline CLI: the evaluation grids of the paper.
+#
+#   python -m latent_rfm.eval_pipeline.cli plan --sweep scannetpp_one_sided \
+#       --sweep-file configs/eval/example.yaml
+#   python -m latent_rfm.eval_pipeline.cli all  --sweep scannetpp_one_sided \
+#       --sweep-file configs/eval/example.yaml --gpus 0,1
+#
+# Four top-level sections:
+#   defaults   shared paths, seed, GPUs
+#   models     name -> (flow config, flow checkpoint)
+#   rgb_heads  name -> RGB head checkpoint
+#   sweeps     named grids over the two registries
+#
+# Model / head paths may be relative to the repository root. Registry names are used as
+# path segments under base_pred_dir, so renaming a model or head orphans its prediction
+# cache. Unknown keys are rejected, so a typo fails instead of silently using a default.
+#
+# Sweep keys:
+#   metric            rgb | depth | both | 3d
+#   dataset           scannetpp | re10k | eth3d. ScanNet++ is scored split into the visible
+#                     and the generated region, RE10K on the whole image (no GT depth; depth
+#                     is scored against VGGT's pseudo-depth), ETH3D on the 3D task only.
+#   eval_protocol     v1 (one-sided) | v2 (two-sided)
+#   dataset_mode      overlap between context and target: high | low
+#   n_context_views   number of context views N
+#                     (metric: 3d is defined for [v2], [low], [2] only)
+#   generation_steps  Euler steps (20 in the paper)
+#   batch_size        {steps: batch size}. The noise is drawn per batch from one seeded stream,
+#                     so the batch size is part of what a seed reproduces.
+#   base_gt_dir / eval_json_path   override the defaults (the split files default to data/splits/)
+
+defaults:
+  base_pred_dir: /path/to/pred_cache          # written by presave; large
+  base_gt_dir: /path/to/scannetpp_subsampled
+  results_dir: /path/to/results               # metric JSONs + markdown tables
+  seed: 42
+  gpus: "0"                                   # "0,1,2,3" runs one presave per GPU
+
+models:
+  riemannian:
+    config: configs/train/riemannian.yaml
+    checkpoint: checkpoints/riemannian.pt
+  euclidean:
+    config: configs/train/euclidean.yaml
+    checkpoint: checkpoints/euclidean.pt
+  da3_large:
+    config: configs/train/da3.yaml
+    checkpoint: checkpoints/da3.pt
+
+rgb_heads:
+  mae_vitb:
+    checkpoint: checkpoints/rgb_head_vitb.pt
+
+sweeps:
+  # Tables 1a and 2, ScanNet++: depth and RGB, visible / generated region.
+  scannetpp_one_sided:
+    metric: both
+    dataset: scannetpp
+    eval_protocol: [v1]
+    dataset_mode: [high, low]
+    n_context_views: [1, 2, 3, 4]
+    generation_steps: [20]
+    models: [riemannian]
+    rgb_heads: [mae_vitb]
+    batch_size: {20: 4}
+
+  scannetpp_two_sided:
+    metric: both
+    dataset: scannetpp
+    eval_protocol: [v2]
+    dataset_mode: [high, low]
+    n_context_views: [2, 4]
+    generation_steps: [20]
+    models: [riemannian]
+    rgb_heads: [mae_vitb]
+    batch_size: {20: 4}
+
+  # Tables 1a and 2, RealEstate10K: depth against VGGT's pseudo-depth, RGB on the whole image.
+  re10k_one_sided:
+    metric: both
+    dataset: re10k
+    base_gt_dir: /path/to/re10k_test_scenes/test
+    eval_protocol: [v1]
+    dataset_mode: [high, low]
+    n_context_views: [1, 2, 3, 4]
+    generation_steps: [20]
+    models: [riemannian]
+    rgb_heads: [mae_vitb]
+    batch_size: {20: 4}
+
+  re10k_two_sided:
+    metric: both
+    dataset: re10k
+    base_gt_dir: /path/to/re10k_test_scenes/test
+    eval_protocol: [v2]
+    dataset_mode: [high, low]
+    n_context_views: [2, 4]
+    generation_steps: [20]
+    models: [riemannian]
+    rgb_heads: [mae_vitb]
+    batch_size: {20: 4}
+
+  # Table 3: Euclidean vs. Riemannian flow (two-sided ScanNet++, N=4, low overlap). The
+  # Riemannian runs are cache hits from scannetpp_two_sided.
+  euclidean_vs_riemannian:
+    metric: both
+    dataset: scannetpp
+    eval_protocol: [v2]
+    dataset_mode: [low]
+    n_context_views: [4]
+    generation_steps: [20]
+    models: [riemannian, euclidean]
+    rgb_heads: [mae_vitb]
+    batch_size: {20: 4}
+
+  # Table D.4: the Euclidean model on the full ScanNet++ grid (its Riemannian rows are the
+  # scannetpp_* sweeps above).
+  euclidean_one_sided:
+    metric: both
+    dataset: scannetpp
+    eval_protocol: [v1]
+    dataset_mode: [high, low]
+    n_context_views: [1, 2, 3, 4]
+    generation_steps: [20]
+    models: [euclidean]
+    rgb_heads: [mae_vitb]
+    batch_size: {20: 4}
+
+  euclidean_two_sided:
+    metric: both
+    dataset: scannetpp
+    eval_protocol: [v2]
+    dataset_mode: [high, low]
+    n_context_views: [2, 4]
+    generation_steps: [20]
+    models: [euclidean]
+    rgb_heads: [mae_vitb]
+    batch_size: {20: 4}
+
+  # Table D.2: the Depth Anything 3 latent (depth).
+  da3_one_sided:
+    metric: depth
+    dataset: scannetpp
+    eval_protocol: [v1]
+    dataset_mode: [high, low]
+    n_context_views: [1, 2, 3, 4]
+    generation_steps: [20]
+    models: [da3_large]
+    batch_size: {20: 4}
+
+  da3_two_sided:
+    metric: depth
+    dataset: scannetpp
+    eval_protocol: [v2]
+    dataset_mode: [high, low]
+    n_context_views: [2, 4]
+    generation_steps: [20]
+    models: [da3_large]
+    batch_size: {20: 4}
+
+  # Table 1b: 3D scan generation (two-sided, two context views, low overlap). Run `presave`,
+  # then scripts/eval_scan_generation.py on its predictions (see the README).
+  scan3d_scannetpp:
+    metric: 3d
+    dataset: scannetpp
+    eval_protocol: [v2]
+    dataset_mode: [low]
+    n_context_views: [2]
+    generation_steps: [20]
+    models: [riemannian]
+    batch_size: {20: 2}
+
+  scan3d_eth3d:
+    metric: 3d
+    dataset: eth3d
+    base_gt_dir: /path/to/eth3d_folders/test
+    eval_protocol: [v2]
+    dataset_mode: [low]
+    n_context_views: [2]
+    generation_steps: [20]
+    models: [riemannian]
+    batch_size: {20: 16}
